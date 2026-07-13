@@ -1,0 +1,8 @@
+.alert {
+    background-color: #FF4672;
+    color: white !important;
+    margin-bottom: 15px !important;
+    padding-top: 6px !important;
+    padding-bottom: 6px !important;
+    font-weight: 600 !important;
+}
